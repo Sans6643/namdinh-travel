@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Trần Hưng Đạo (Trần Quốc Tuấn)",
+    "period": "1228 – 1300",
+    "title": "Hưng Đạo Đại Vương – Anh hùng dân tộc",
+    "description": "Danh tướng vĩ đại nhất lịch sử Việt Nam, 3 lần chỉ huy quân dân Đại Việt đánh thắng giặc Mông – Nguyên xâm lược. Ông được phong Hưng Đạo Đại Vương, được nhân dân tôn thờ như Thánh. Tác phẩm «Binh thư yếu lược» và «Hịch tướng sĩ» là những áng văn bất hủ.",
+    "achievement": "3 lần chiến thắng quân Mông Nguyên",
+    "location": "Đền Bảo Lộc, xã Mỹ Phúc",
+    "image": "tran_hung_dao.jpg",
+    "category": "Anh hùng"
+  },
+  {
+    "id": 2,
+    "name": "Trần Thái Tông (Trần Cảnh)",
+    "period": "1218 – 1277",
+    "title": "Vị vua sáng lập vương triều Trần",
+    "description": "Vị hoàng đế đầu tiên của nhà Trần, người đặt nền móng cho triều đại Trần huy hoàng. Trong thời trị vì, ông tổ chức được cuộc kháng chiến chống Mông Cổ lần thứ nhất thắng lợi năm 1258.",
+    "achievement": "Sáng lập và củng cố vương triều Trần",
+    "location": "Đền Trần, TP Nam Định",
+    "image": "tran_thai_tong.jpg",
+    "category": "Vua Trần"
+  },
+  {
+    "id": 3,
+    "name": "Nguyễn Khuyến",
+    "period": "1835 – 1909",
+    "title": "Nhà thơ yêu nước – Tam Nguyên Yên Đổ",
+    "description": "Đại thi hào của văn học Việt Nam thế kỷ 19, người đỗ đầu cả ba kỳ thi Hương, Hội, Đình (Tam Nguyên). Quê ở làng Vị Hạ (Yên Đổ), huyện Bình Lục. Nổi tiếng với chùm thơ «Thu điếu», «Thu vịnh», «Thu ẩm» và nhiều bài thơ trào phúng sâu sắc.",
+    "achievement": "Tam Nguyên, tác giả thơ Thu bất hủ",
+    "location": "Làng Yên Đổ, huyện Bình Lục (nay thuộc Hà Nam)",
+    "image": "nguyen_khuyen.jpg",
+    "category": "Văn học"
+  },
+  {
+    "id": 4,
+    "name": "Tú Xương (Trần Tế Xương)",
+    "period": "1870 – 1907",
+    "title": "Nhà thơ trào phúng xuất sắc",
+    "description": "Nhà thơ trào phúng độc đáo nhất văn học Việt Nam cuối thế kỷ 19. Quê ở làng Vị Xuyên, TP Nam Định. Thơ Tú Xương phản ánh hiện thực xã hội đương thời với lời lẽ chua cay, sắc bén nhưng đầy tình người. Nổi tiếng với bài «Thương vợ», «Đất Vị Hoàng»...",
+    "achievement": "Đỉnh cao thơ trào phúng Việt Nam",
+    "location": "TP Nam Định",
+    "image": "tu_xuong.jpg",
+    "category": "Văn học"
+  },
+  {
+    "id": 5,
+    "name": "Lương Thế Vinh",
+    "period": "1441 – 1496",
+    "title": "Trạng Lường – Thần đồng toán học",
+    "description": "Trạng nguyên đỗ đầu thiên hạ năm 1463. Được mệnh danh là «Trạng Lường» vì tài tính toán xuất chúng. Ông viết cuốn «Đại thành toán pháp» – sách toán học đầu tiên của Việt Nam. Quê ở xã Liên Bảo, huyện Vụ Bản.",
+    "achievement": "Trạng nguyên, viết sách toán học đầu tiên",
+    "location": "Xã Liên Bảo, huyện Vụ Bản",
+    "image": "luong_the_vinh.jpg",
+    "category": "Khoa học"
+  },
+  {
+    "id": 6,
+    "name": "Văn Cao",
+    "period": "1923 – 1995",
+    "title": "Tác giả Quốc ca Việt Nam",
+    "description": "Nhạc sĩ, họa sĩ, nhà thơ tài năng. Quê gốc ở Nam Định. Ông là tác giả của bài «Tiến quân ca» – Quốc ca nước CHXHCN Việt Nam, cùng nhiều tác phẩm âm nhạc bất hủ như «Thiên Thai», «Trương Chi», «Bến xuân»...",
+    "achievement": "Tác giả Quốc ca Việt Nam",
+    "location": "Nam Định",
+    "image": "van_cao.jpg",
+    "category": "Nghệ thuật"
+  }
+]

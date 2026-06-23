@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Đúc đồng Tống Xá",
+    "location": "Xã Yên Xá, huyện Ý Yên",
+    "established": "Thế kỷ 10",
+    "description": "Làng đúc đồng nổi tiếng nhất miền Bắc, với hơn 1.000 năm lịch sử. Các sản phẩm đồng của Tống Xá được xuất khẩu rộng rãi. Đây là nơi sản xuất nhiều tượng đồng, chuông đồng, đỉnh đồng nổi tiếng trong cả nước.",
+    "products": ["Tượng đồng", "Chuông đồng", "Đỉnh hương", "Đồ thờ cúng", "Đồ mỹ nghệ"],
+    "workers": "5.000+",
+    "image": "duc_dong.jpg",
+    "icon": "🔔"
+  },
+  {
+    "id": 2,
+    "name": "Sơn mài Cát Đằng",
+    "location": "Xã Yên Tiến, huyện Ý Yên",
+    "established": "Thế kỷ 17",
+    "description": "Làng nghề sơn mài truyền thống với kỹ thuật độc đáo. Sản phẩm sơn mài Cát Đằng nổi tiếng với màu sắc bền đẹp, họa tiết tinh xảo, được ưa chuộng trong và ngoài nước.",
+    "products": ["Tranh sơn mài", "Bình hoa sơn mài", "Khay sơn mài", "Đồ nội thất sơn mài"],
+    "workers": "3.000+",
+    "image": "son_mai.jpg",
+    "icon": "🎨"
+  },
+  {
+    "id": 3,
+    "name": "Chạm khắc gỗ La Xuyên",
+    "location": "Xã Yên Ninh, huyện Ý Yên",
+    "established": "Thế kỷ 15",
+    "description": "Làng nghề chạm khắc gỗ nổi tiếng, nơi sản sinh nhiều nghệ nhân tài hoa. Các sản phẩm từ làng La Xuyên như sập gụ, tủ chè, bàn ghế chạm khắc tinh vi được ưa chuộng khắp cả nước.",
+    "products": ["Sập gụ tủ chè", "Đồ thờ cúng", "Tượng gỗ", "Đồ mỹ nghệ"],
+    "workers": "4.000+",
+    "image": "cham_khac_go.jpg",
+    "icon": "🪵"
+  },
+  {
+    "id": 4,
+    "name": "Cây cảnh Vị Khê",
+    "location": "Xã Điền Xá, huyện Nam Trực",
+    "established": "Thế kỷ 16",
+    "description": "Làng cây cảnh nghệ thuật nổi tiếng với kỹ thuật uốn cây, tạo dáng độc đáo. Vị Khê cung cấp cây cảnh cho khắp cả nước và xuất khẩu sang các nước lân cận. Các loại cây được tạo hình thành rồng, phượng, hạc tinh xảo.",
+    "products": ["Cây cảnh bonsai", "Cây tạo dáng nghệ thuật", "Cây thế các loại"],
+    "workers": "2.000+",
+    "image": "cay_canh.jpg",
+    "icon": "🌿"
+  },
+  {
+    "id": 5,
+    "name": "Dệt lụa Cổ Chất",
+    "location": "Xã Phương Định, huyện Trực Ninh",
+    "established": "Thế kỷ 18",
+    "description": "Làng dệt lụa truyền thống với những tấm lụa mịn, óng ánh. Lụa Cổ Chất nổi tiếng với độ bền cao, màu sắc tươi sáng và hoa văn đặc sắc, được dùng để may áo dài và trang phục truyền thống.",
+    "products": ["Lụa trơn", "Lụa hoa văn", "Khăn lụa", "Vải lụa các loại"],
+    "workers": "1.500+",
+    "image": "det_lua.jpg",
+    "icon": "🧵"
+  },
+  {
+    "id": 6,
+    "name": "Muối biển Hải Hậu",
+    "location": "Huyện Hải Hậu",
+    "established": "Thế kỷ 14",
+    "description": "Nghề làm muối biển truyền thống ven biển Nam Định. Muối Hải Hậu nổi tiếng với hạt to, trắng tinh, hàm lượng NaCl cao. Là một phần quan trọng trong đời sống kinh tế và văn hóa của người dân ven biển.",
+    "products": ["Muối hạt thô", "Muối tinh", "Muối ớt", "Muối vừng"],
+    "workers": "8.000+",
+    "image": "muoi_bien.jpg",
+    "icon": "🧂"
+  }
+]

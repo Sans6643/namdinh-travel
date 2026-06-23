@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Phở Bò Nam Định",
+    "type": "Món chính",
+    "description": "Phở bò Nam Định được công nhận là Di sản văn hóa phi vật thể quốc gia. Khác với phở Hà Nội, phở Nam Định có nước dùng trong vắt hơn, vị ngọt thanh đặc trưng từ xương bò hầm kỹ, sợi phở nhỏ và mềm hơn. Đây là linh hồn ẩm thực của người Nam Định.",
+    "ingredients": ["Bánh phở sợi nhỏ", "Thịt bò tươi", "Xương bò hầm lâu", "Hành tây", "Gừng nướng", "Gia vị đặc biệt"],
+    "where_to_eat": "Các quán phở trên phố Năng Tĩnh, chợ Rồng, phố cổ",
+    "price_range": "35.000 – 70.000 VNĐ",
+    "image": "pho_bo.jpg",
+    "is_specialty": true
+  },
+  {
+    "id": 2,
+    "name": "Bánh Gạo Nam Định",
+    "type": "Bánh truyền thống",
+    "description": "Bánh gạo (bánh giò, bánh cuốn) là món ăn sáng quen thuộc của người Nam Định. Làm từ bột gạo nguyên chất, nhân thịt băm, hành khô, được gói lá chuối và hấp chín. Vị thanh đạm, dễ ăn.",
+    "ingredients": ["Bột gạo", "Thịt lợn băm", "Hành khô", "Lá chuối tươi"],
+    "where_to_eat": "Chợ Rồng, các phố ẩm thực buổi sáng",
+    "price_range": "15.000 – 25.000 VNĐ",
+    "image": "banh_gao.jpg",
+    "is_specialty": false
+  },
+  {
+    "id": 3,
+    "name": "Kẹo Dồi & Kẹo Sìu Châu",
+    "type": "Đặc sản",
+    "description": "Kẹo sìu châu (hay còn gọi là kẹo lạc dồi) là đặc sản nổi tiếng của Nam Định. Được làm từ lạc rang, đường mía, vừng, có vị ngọt bùi đặc trưng. Thường được bán dưới dạng que dài, là quà tặng yêu thích của du khách.",
+    "ingredients": ["Lạc rang", "Đường mía", "Vừng trắng", "Mạch nha"],
+    "where_to_eat": "Các tiệm kẹo phố Hoàng Văn Thụ, chợ Rồng",
+    "price_range": "50.000 – 150.000 VNĐ/túi",
+    "image": "keo_doi.jpg",
+    "is_specialty": true
+  },
+  {
+    "id": 4,
+    "name": "Gỏi Cá Mai",
+    "type": "Hải sản",
+    "description": "Gỏi cá mai là món đặc sản vùng biển Hải Hậu. Cá mai tươi được thái mỏng ướp chanh, ăn kèm với rau thơm, bánh tráng, lạc rang và nước mắm chua ngọt đặc biệt. Hương vị tươi ngon, độc đáo.",
+    "ingredients": ["Cá mai tươi", "Rau thơm các loại", "Lạc rang giã nhỏ", "Nước mắm chua ngọt", "Bánh tráng"],
+    "where_to_eat": "Hàng quán ven biển Thịnh Long, Hải Hậu",
+    "price_range": "80.000 – 150.000 VNĐ",
+    "image": "goi_ca_mai.jpg",
+    "is_specialty": true
+  },
+  {
+    "id": 5,
+    "name": "Bánh Cuốn Làng Kênh",
+    "type": "Bánh truyền thống",
+    "description": "Bánh cuốn làng Kênh (xã Mỹ Thắng) nổi tiếng với lớp bánh mỏng như tờ giấy, mịn và dai, nhân thịt hành thanh đạm. Được phục vụ cùng chả giò chiên giòn và nước chấm pha theo công thức gia truyền.",
+    "ingredients": ["Bột gạo xay ướt", "Thịt lợn xay", "Hành khô phi vàng", "Mộc nhĩ", "Chả lụa"],
+    "where_to_eat": "Làng Kênh, xã Mỹ Thắng, huyện Mỹ Lộc",
+    "price_range": "25.000 – 45.000 VNĐ",
+    "image": "banh_cuon.jpg",
+    "is_specialty": false
+  },
+  {
+    "id": 6,
+    "name": "Tương Bần & Muối Vừng",
+    "type": "Gia vị đặc sản",
+    "description": "Tương Nam Định (tương bần) là loại tương lên men truyền thống từ đỗ tương và nếp rang, có hương vị đặc trưng, ngọt dịu. Muối vừng vùng biển Nam Định cũng nổi tiếng với hạt to, trắng tinh.",
+    "ingredients": ["Đỗ tương rang", "Gạo nếp rang", "Muối biển", "Nước mưa"],
+    "where_to_eat": "Chợ Rồng, siêu thị địa phương",
+    "price_range": "20.000 – 60.000 VNĐ",
+    "image": "tuong_ban.jpg",
+    "is_specialty": false
+  }
+]

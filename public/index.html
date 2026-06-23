@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nam Định – Vùng Đất Địa Linh Nhân Kiệt | Du lịch Nam Định</title>
+  <meta name="description" content="Khám phá Nam Định – vùng đất phát tích của vương triều Trần với hơn 1.300 di tích lịch sử, 200 lễ hội truyền thống, ẩm thực đặc sắc và làng nghề truyền thống." />
+  <meta name="keywords" content="Nam Định, du lịch Nam Định, Đền Trần, Phủ Dầy, Khai ấn, phở bò Nam Định, làng nghề, vương triều Trần" />
+  <meta property="og:title" content="Nam Định – Vùng Đất Địa Linh Nhân Kiệt" />
+  <meta property="og:description" content="Khám phá vùng đất phát tích của vương triều Trần với di sản văn hóa phong phú." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🏛️</span>
+      <span>Nam Định</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#overview">Tổng quan</a>
+      <a href="#history">Lịch sử</a>
+      <a href="#attractions">Địa danh</a>
+      <a href="#festivals">Lễ hội</a>
+      <a href="#cuisine">Ẩm thực</a>
+      <a href="#crafts">Làng nghề</a>
+      <a href="#people">Danh nhân</a>
+      <a href="#contact">Liên hệ</a>
+    </div>
+    <button class="nav-search-btn" id="searchBtn" title="Tìm kiếm" aria-label="Tìm kiếm">🔍</button>
+    <div class="hamburger" id="hamburger" aria-label="Menu" role="button">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== SEARCH OVERLAY ===== -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="Tìm kiếm">
+    <div class="search-box">
+      <div class="search-input-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Tìm kiếm địa danh, ẩm thực, lễ hội..." autocomplete="off" />
+        <span class="search-close" id="searchClose">✕</span>
+      </div>
+      <div class="search-results" id="searchResults" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-bg-img"></div>
+    <div class="hero-bg"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-ornament top">
+      <div class="ornament-line">⚜ TỈNH NAM ĐỊNH ⚜</div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🏅</span>
+        <span>Vùng đất địa linh nhân kiệt</span>
+      </div>
+      <h1 class="hero-title">Nam Định</h1>
+      <p class="hero-subtitle">Cố Đô Vương Triều Trần · Di Sản Ngàn Năm</p>
+      <p class="hero-desc">
+        Vùng đất hội tụ tinh hoa văn hóa ngàn năm, nơi phát tích của vương triều Trần huy hoàng —
+        ba lần chiến thắng quân Mông Nguyên xâm lược, ghi danh vào lịch sử dân tộc.
+      </p>
+      <div class="hero-cta">
+        <a href="#attractions" class="btn-primary" id="exploreBtn">🗺️ Khám phá ngay</a>
+        <a href="#history" class="btn-outline">📜 Tìm hiểu lịch sử</a>
+      </div>
+    </div>
+
+    <div class="hero-ornament bottom">
+      <div class="ornament-line">❖ KHÁM PHÁ – TRẢI NGHIỆM – YÊU THƯƠNG ❖</div>
+    </div>
+
+    <div class="hero-stats" id="heroStats">
+      <div class="hero-stat">
+        <div class="hero-stat-value" data-count="1300">0</div>
+        <div class="hero-stat-label">Di tích lịch sử</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value" data-count="200">0</div>
+        <div class="hero-stat-label">Lễ hội/năm</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value" data-count="100">0</div>
+        <div class="hero-stat-label">Làng nghề</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value" data-count="1930">0</div>
+        <div class="hero-stat-label">Nghìn dân số</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value" data-count="600">0</div>
+        <div class="hero-stat-label">Nhà thờ Công giáo</div>
+      </div>
+    </div>
+
+    <div class="scroll-down">
+      <span>▼</span>
+      <span>Cuộn xuống</span>
+    </div>
+  </section>
+
+  <!-- ===== OVERVIEW SECTION ===== -->
+  <section id="overview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Tổng quan</span>
+        <h2 class="section-title">Về <span class="highlight">Nam Định</span></h2>
+        <div class="section-divider"><span class="divider-icon">🏛️</span></div>
+        <p class="section-desc">Vùng đất trung tâm đồng bằng sông Hồng với hàng nghìn năm lịch sử văn hóa phong phú</p>
+      </div>
+
+      <div class="facts-grid reveal" id="factsGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+
+      <div class="overview-content reveal" id="overviewContent">
+        <!-- Loaded from API -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HISTORY SECTION ===== -->
+  <section id="history">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Lịch sử</span>
+        <h2 class="section-title">Dòng Chảy <span class="highlight">Lịch Sử</span></h2>
+        <div class="section-divider"><span class="divider-icon">📜</span></div>
+        <p class="section-desc">Từ vương triều Trần huy hoàng đến hành trình phát triển của vùng đất ngàn năm văn hiến</p>
+      </div>
+
+      <div class="timeline" id="historyTimeline">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ATTRACTIONS SECTION ===== -->
+  <section id="attractions" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Địa danh</span>
+        <h2 class="section-title">Điểm Đến <span class="highlight">Nổi Bật</span></h2>
+        <div class="section-divider"><span class="divider-icon">🗺️</span></div>
+        <p class="section-desc">Khám phá những địa danh lịch sử, tâm linh, thiên nhiên tuyệt đẹp của Nam Định</p>
+      </div>
+
+      <div class="filter-tabs reveal" id="attractionFilters">
+        <button class="filter-tab active" data-filter="all">Tất cả</button>
+        <button class="filter-tab" data-filter="tamlinh">⛩️ Tâm linh</button>
+        <button class="filter-tab" data-filter="thiennhien">🌿 Thiên nhiên</button>
+        <button class="filter-tab" data-filter="bien">🌊 Biển</button>
+        <button class="filter-tab" data-filter="dichkhac">🏛️ Di tích</button>
+      </div>
+
+      <div class="attractions-grid" id="attractionsGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FESTIVALS SECTION ===== -->
+  <section id="festivals">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Lễ hội</span>
+        <h2 class="section-title">Lễ Hội <span class="highlight">Truyền Thống</span></h2>
+        <div class="section-divider"><span class="divider-icon">🎊</span></div>
+        <p class="section-desc">Hơn 200 lễ hội diễn ra quanh năm, gìn giữ nét văn hóa đặc sắc của người Nam Định</p>
+      </div>
+
+      <div class="festivals-grid" id="festivalsGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUISINE SECTION ===== -->
+  <section id="cuisine" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Ẩm thực</span>
+        <h2 class="section-title">Tinh Hoa <span class="highlight">Ẩm Thực</span></h2>
+        <div class="section-divider"><span class="divider-icon">🍜</span></div>
+        <p class="section-desc">Từ phở bò Di sản văn hóa phi vật thể quốc gia đến những đặc sản biển dân dã hấp dẫn</p>
+      </div>
+
+      <div class="cuisine-grid" id="cuisineGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CRAFTS SECTION ===== -->
+  <section id="crafts">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Làng nghề</span>
+        <h2 class="section-title">Làng Nghề <span class="highlight">Truyền Thống</span></h2>
+        <div class="section-divider"><span class="divider-icon">🔔</span></div>
+        <p class="section-desc">Hàng trăm làng nghề thủ công mỹ nghệ tinh xảo được truyền từ đời này sang đời khác</p>
+      </div>
+
+      <div class="crafts-grid" id="craftsGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PEOPLE SECTION ===== -->
+  <section id="people" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Danh nhân</span>
+        <h2 class="section-title">Người Con <span class="highlight">Ưu Tú</span></h2>
+        <div class="section-divider"><span class="divider-icon">⭐</span></div>
+        <p class="section-desc">Những danh nhân lịch sử, văn hóa, khoa học kiệt xuất được sinh ra trên mảnh đất Nam Định</p>
+      </div>
+
+      <div class="people-grid" id="peopleGrid">
+        <div class="loading"><div class="loading-dot"></div><div class="loading-dot"></div><div class="loading-dot"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP SECTION ===== -->
+  <section id="map-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Vị trí</span>
+        <h2 class="section-title">Bản Đồ & <span class="highlight">Hành Chính</span></h2>
+        <div class="section-divider"><span class="divider-icon">📍</span></div>
+        <p class="section-desc">Nam Định – cách Hà Nội 100km về phía Nam, nằm ở trung tâm đồng bằng sông Hồng</p>
+      </div>
+
+      <div class="map-wrapper reveal">
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238094.46657993!2d106.00882174360938!3d20.43881765000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31724d28b14ba429%3A0xdbbf4f1fc42e0fe5!2zVGjDoG5oIHBo4buRIE5hbSDEkOG7i25o!5e0!3m2!1svi!2svn!4v1718000000000!5m2!1svi!2svn"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Bản đồ Nam Định"
+          ></iframe>
+        </div>
+        <div class="map-info">
+          <div class="map-info-card">
+            <h4>📍 Vị trí địa lý</h4>
+            <p>Nằm ở trung tâm đồng bằng sông Hồng, phía Nam Hà Nội 100km. Giáp Hà Nam, Thái Bình, Ninh Bình và vịnh Bắc Bộ.</p>
+          </div>
+          <div class="map-info-card">
+            <h4>🗺️ Đơn vị hành chính</h4>
+            <p>1 thành phố và 9 huyện: Mỹ Lộc, Vụ Bản, Ý Yên, Nghĩa Hưng, Nam Trực, Trực Ninh, Xuân Trường, Giao Thủy, Hải Hậu.</p>
+          </div>
+          <div class="map-info-card">
+            <h4>🚗 Di chuyển đến Nam Định</h4>
+            <div class="directions-grid">
+              <div class="direction-item">
+                <span class="direction-icon">🚗</span>
+                <div>
+                  <div class="direction-label">Ô tô từ Hà Nội</div>
+                  <div>~1.5 giờ</div>
+                </div>
+              </div>
+              <div class="direction-item">
+                <span class="direction-icon">🚂</span>
+                <div>
+                  <div class="direction-label">Tàu hỏa</div>
+                  <div>~1.5–2 giờ</div>
+                </div>
+              </div>
+              <div class="direction-item">
+                <span class="direction-icon">🚌</span>
+                <div>
+                  <div class="direction-label">Xe khách</div>
+                  <div>~2 giờ</div>
+                </div>
+              </div>
+              <div class="direction-item">
+                <span class="direction-icon">🛵</span>
+                <div>
+                  <div class="direction-label">Xe máy</div>
+                  <div>~2.5 giờ</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="map-info-card">
+            <h4>☀️ Khí hậu & Thời tiết</h4>
+            <p>Nhiệt đới gió mùa. Mùa hè (5–9) nóng ẩm, mùa đông (11–3) mát lạnh. Thời điểm lý tưởng: tháng 10 – 4.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Liên hệ</span>
+        <h2 class="section-title">Liên Hệ & <span class="highlight">Hỏi Đáp</span></h2>
+        <div class="section-divider"><span class="divider-icon">✉️</span></div>
+        <p class="section-desc">Có câu hỏi về du lịch Nam Định? Chúng tôi luôn sẵn sàng hỗ trợ bạn</p>
+      </div>
+
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <h3>Thông tin liên hệ</h3>
+          <p>Chúng tôi rất vui được hỗ trợ bạn lên kế hoạch cho chuyến thăm Nam Định đáng nhớ. Hãy liên hệ với chúng tôi qua các kênh bên dưới.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Địa chỉ</div>
+                <div class="contact-item-value">Số 2 Trần Thánh Tông, TP Nam Định</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <div class="contact-item-label">Điện thoại</div>
+                <div class="contact-item-value">(0228) 3849 400</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">dulich@namdinh.gov.vn</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div>
+                <div class="contact-item-label">Giờ làm việc</div>
+                <div class="contact-item-value">T2–T6: 7:30 – 17:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Họ và tên <span>*</span></label>
+                <input type="text" id="contactName" name="name" placeholder="Nguyễn Văn A" required />
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Số điện thoại</label>
+                <input type="tel" id="contactPhone" name="phone" placeholder="0901 234 567" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email <span>*</span></label>
+              <input type="email" id="contactEmail" name="email" placeholder="email@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Chủ đề</label>
+              <select id="contactSubject" name="subject">
+                <option value="Hỏi về du lịch">🗺️ Hỏi về du lịch</option>
+                <option value="Hỏi về lễ hội">🎊 Hỏi về lễ hội</option>
+                <option value="Hỏi về ẩm thực">🍜 Hỏi về ẩm thực</option>
+                <option value="Hỏi về lưu trú">🏨 Hỏi về lưu trú</option>
+                <option value="Góp ý website">💬 Góp ý website</option>
+                <option value="Khác">📌 Khác</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Nội dung <span>*</span></label>
+              <textarea id="contactMessage" name="message" placeholder="Hãy chia sẻ câu hỏi hoặc ý kiến của bạn..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="formSubmit">
+              ✉️ Gửi tin nhắn
+            </button>
+            <div class="form-message" id="formMessage"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-brand">
+            <span class="brand-icon">🏛️</span>
+            <span>Nam Định Travel</span>
+          </div>
+          <p>Cổng thông tin du lịch Nam Định – Vùng đất địa linh nhân kiệt, phát tích vương triều Trần huy hoàng trong lịch sử Việt Nam.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Khám phá</h5>
+          <ul>
+            <li><a href="#attractions">🏛️ Địa danh</a></li>
+            <li><a href="#festivals">🎊 Lễ hội</a></li>
+            <li><a href="#cuisine">🍜 Ẩm thực</a></li>
+            <li><a href="#crafts">🔔 Làng nghề</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Tìm hiểu</h5>
+          <ul>
+            <li><a href="#overview">📖 Tổng quan</a></li>
+            <li><a href="#history">📜 Lịch sử</a></li>
+            <li><a href="#people">⭐ Danh nhân</a></li>
+            <li><a href="#map-section">📍 Bản đồ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Hỗ trợ</h5>
+          <ul>
+            <li><a href="#contact">✉️ Liên hệ</a></li>
+            <li><a href="tel:02283849400">📞 (0228) 3849 400</a></li>
+            <li><a href="https://namdinh.gov.vn" target="_blank">🌐 namdinh.gov.vn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 <span class="gold">Nam Định Travel</span>. Được tạo với <span class="heart">❤️</span> cho quê hương Nam Định.</p>
+        <p>Dữ liệu từ: <a href="https://namdinh.gov.vn" target="_blank" style="color:var(--gold)">UBND tỉnh Nam Định</a> & các nguồn lịch sử</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="back-to-top" title="Lên đầu trang" aria-label="Lên đầu trang">▲</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

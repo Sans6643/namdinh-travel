@@ -1,0 +1,62 @@
+{
+  "name": "Nam Định",
+  "slogan": "Vùng đất địa linh nhân kiệt - Cố đô của vương triều Trần",
+  "area": 1668,
+  "population": 1930000,
+  "districts": 9,
+  "capital": "Thành phố Nam Định",
+  "region": "Đồng bằng sông Hồng",
+  "coordinates": {
+    "lat": 20.4388,
+    "lng": 106.1621
+  },
+  "distance_hanoi": 100,
+  "history_summary": "Nam Định là vùng đất giàu truyền thống văn hóa, lịch sử hàng ngàn năm. Đây là nơi phát tích của vương triều Trần – triều đại hưng thịnh bậc nhất trong lịch sử phong kiến Việt Nam với 3 lần đánh thắng quân Mông – Nguyên xâm lược. Tỉnh sở hữu hơn 1.300 di tích lịch sử – văn hóa và hơn 200 lễ hội truyền thống diễn ra quanh năm.",
+  "key_facts": [
+    { "icon": "🏛️", "label": "Di tích lịch sử", "value": "1.300+", "unit": "di tích" },
+    { "icon": "🎊", "label": "Lễ hội truyền thống", "value": "200+", "unit": "lễ hội/năm" },
+    { "icon": "🏘️", "label": "Làng nghề", "value": "100+", "unit": "làng nghề" },
+    { "icon": "⛪", "label": "Nhà thờ Công giáo", "value": "600+", "unit": "nhà thờ" },
+    { "icon": "🌾", "label": "Diện tích tự nhiên", "value": "1.668", "unit": "km²" },
+    { "icon": "👥", "label": "Dân số", "value": "1,93", "unit": "triệu người" }
+  ],
+  "history_timeline": [
+    {
+      "year": "938",
+      "title": "Thời kỳ đầu",
+      "description": "Vùng đất Nam Định thuộc lộ Thiên Trường, một trong những vùng đất quan trọng của Đại Việt."
+    },
+    {
+      "year": "1225–1400",
+      "title": "Vương triều Trần",
+      "description": "Nam Định là đất phát tích của nhà Trần. Hưng Đạo Đại Vương Trần Quốc Tuấn – anh hùng dân tộc vĩ đại – cùng 3 lần chiến thắng quân Mông Nguyên."
+    },
+    {
+      "year": "1802",
+      "title": "Thời Nguyễn",
+      "description": "Năm 1822, vua Minh Mạng đặt tên tỉnh Nam Định. Trở thành trung tâm kinh tế, văn hóa quan trọng của miền Bắc."
+    },
+    {
+      "year": "1884–1945",
+      "title": "Thời Pháp thuộc",
+      "description": "Nhà máy dệt Nam Định (1889) – nhà máy dệt đầu tiên của Đông Dương – được xây dựng, biến Nam Định thành trung tâm công nghiệp dệt."
+    },
+    {
+      "year": "1945–1975",
+      "title": "Kháng chiến",
+      "description": "Nhân dân Nam Định anh dũng kháng chiến, đóng góp lớn cho sự nghiệp giải phóng dân tộc và thống nhất đất nước."
+    },
+    {
+      "year": "1975–nay",
+      "title": "Đổi mới & Phát triển",
+      "description": "Nam Định phát triển mạnh mẽ về kinh tế, văn hóa, du lịch, trở thành tỉnh quan trọng tại vùng đồng bằng sông Hồng."
+    }
+  ],
+  "administrative": {
+    "city": "Thành phố Nam Định",
+    "districts": [
+      "Mỹ Lộc", "Vụ Bản", "Ý Yên", "Nghĩa Hưng", "Nam Trực",
+      "Trực Ninh", "Xuân Trường", "Giao Thủy", "Hải Hậu"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Lễ hội Khai ấn Đền Trần",
+    "month": 1,
+    "lunar_date": "Đêm 14 rạng 15 tháng Giêng",
+    "location": "Đền Trần, TP Nam Định",
+    "description": "Lễ hội lớn nhất Nam Định, diễn ra vào đêm 14 rạng 15 tháng Giêng âm lịch. Nghi lễ khai ấn đánh dấu sự khởi đầu của mùa xuân và cầu mong quốc thái dân an. Hàng triệu người từ khắp nơi đổ về để xin ấn Đền Trần với ước nguyện thăng quan tiến chức, mọi sự hanh thông.",
+    "highlights": ["Lễ rước kiệu long trọng", "Phát ấn lúc nửa đêm", "Hàng triệu lượt du khách", "Biểu diễn nghệ thuật truyền thống"],
+    "duration": "3 ngày (14-16 tháng Giêng âm lịch)",
+    "significance": "Quốc gia",
+    "image": "le_khai_an.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lễ hội Phủ Dầy",
+    "month": 3,
+    "lunar_date": "Tháng 3 âm lịch",
+    "location": "Phủ Dầy, huyện Vụ Bản",
+    "description": "Lễ hội tín ngưỡng thờ Mẫu Liễu Hạnh – Đệ nhất Thánh Mẫu trong tín ngưỡng dân gian Việt Nam. Nổi bật với nghi lễ hầu đồng, hát văn đặc sắc và đám rước kéo dài hàng giờ đồng hồ.",
+    "highlights": ["Hầu đồng – hát văn truyền thống", "Đám rước kiệu hoành tráng", "Nghi thức tế lễ trang nghiêm", "Biểu diễn dân gian"],
+    "duration": "10 ngày",
+    "significance": "Quốc gia – UNESCO",
+    "image": "le_phu_day.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Hội chùa Keo Hành Thiện",
+    "month": 9,
+    "lunar_date": "Tháng 9 âm lịch",
+    "location": "Xã Xuân Hồng, huyện Xuân Trường",
+    "description": "Lễ hội truyền thống của ngôi chùa cổ Keo Hành Thiện, một trong những ngôi chùa cổ kính và đẹp nhất Việt Nam. Hội diễn ra với các nghi lễ Phật giáo truyền thống và nhiều trò chơi dân gian đặc sắc.",
+    "highlights": ["Chùa cổ 1.000 năm tuổi", "Nghi lễ Phật giáo trang nghiêm", "Bơi thuyền, đấu vật", "Chợ hội sầm uất"],
+    "duration": "3 ngày",
+    "significance": "Tỉnh",
+    "image": "hoi_chua_keo.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Lễ hội Chùa Cổ Lễ",
+    "month": 9,
+    "lunar_date": "15-16 tháng 9 âm lịch",
+    "location": "TT Cổ Lễ, huyện Trực Ninh",
+    "description": "Lễ hội tại chùa Cổ Lễ – ngôi chùa độc đáo kết hợp kiến trúc Phật giáo và Gothic. Lễ hội có nghi thức đặc biệt: Thi bơi thuyền rồng, thi cỗ chay và cầu nguyện hòa bình.",
+    "highlights": ["Đua thuyền rồng trên sông", "Thi cỗ chay đặc biệt", "Rước kiệu qua sông"],
+    "duration": "2 ngày",
+    "significance": "Tỉnh",
+    "image": "le_chua_co_le.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Lễ hội Đền Bảo Lộc",
+    "month": 8,
+    "lunar_date": "10 tháng 8 âm lịch",
+    "location": "Xã Mỹ Phúc, huyện Mỹ Lộc",
+    "description": "Lễ hội thờ Hưng Đạo Đại Vương Trần Quốc Tuấn – Anh hùng dân tộc vĩ đại của Việt Nam. Diễn ra long trọng với các nghi lễ tôn vinh người anh hùng 3 lần đánh thắng quân Mông Nguyên.",
+    "highlights": ["Lễ tế Hưng Đạo Đại Vương", "Diễu hành lịch sử", "Triển lãm về vương triều Trần"],
+    "duration": "2 ngày",
+    "significance": "Quốc gia",
+    "image": "den_bao_loc.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Lễ hội Cây Lúa (Lễ hội nông nghiệp)",
+    "month": 6,
+    "lunar_date": "Tháng 6 âm lịch",
+    "location": "Các huyện đồng bằng",
+    "description": "Lễ hội truyền thống của nông dân Nam Định sau mùa gặt, cầu nguyện mưa thuận gió hòa, mùa màng bội thu. Gắn liền với văn hóa lúa nước truyền thống của vùng đồng bằng sông Hồng.",
+    "highlights": ["Nghi lễ cúng thần nông", "Các trò chơi dân gian", "Hát quan họ", "Ẩm thực địa phương"],
+    "duration": "1 ngày",
+    "significance": "Địa phương",
+    "image": "le_cay_lua.jpg"
+  }
+]
